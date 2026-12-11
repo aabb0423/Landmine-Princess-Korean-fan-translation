@@ -2,7 +2,6 @@
 
 미나와의 데이트와 선택에 따라 결말이 달라지는 연애 시뮬레이션의 팬 한글 패치입니다. [Steam 상점](https://store.steampowered.com/app/3263330/Landmine_Princess/)
 
-[NO ENTRY 한글 패치 안내](README_NO_ENTRY.md)
 
 | 지원 환경 | Steam 빌드 ID | 패치 파일 |
 | --- | --- | --- |
